@@ -1,0 +1,20 @@
+[0:02] Dana: Hi Marcus, thanks for jumping on. Before I say anything about us, why did you take the call? What would be most helpful to get out of the next half hour?
+[0:14] Marcus: Honestly, I need to figure out fast whether you can help. We're opening two new distribution centers in March, and I have to get forty new account reps hired and selling before those sites go live.
+[0:31] Dana: Got it. Mind if I ask a few questions to understand the context?
+[0:35] Marcus: Go ahead.
+[0:37] Dana: Forty reps by March is a lot. Why not stagger it and ramp half of them later in the year?
+[0:45] Marcus: We can't. We already signed the leases and we told the board those two sites would be at quota by the end of Q2. If the reps aren't selling in March, we miss a number we've already committed to, and that's on me.
+[1:04] Dana: Understood. What have you tried so far to get them ramped?
+[1:09] Marcus: Today every new hire shadows a senior rep for six weeks. And we looked at Northwind Learning last month, and we talked about just building a course ourselves.
+[1:22] Dana: Are those options good enough to get you to March?
+[1:26] Marcus: No. Shadowing doesn't scale, I'd be pulling my ten best people off the phones to babysit forty new ones. Northwind quoted us a four-month implementation, and we don't have four months. And building it ourselves means taking enablement off everything else, which I can't do with two people.
+[1:49] Dana: Let me check I have this right. You're trying to get forty reps selling by March because the board number depends on those two sites, and shadowing, Northwind and building it yourself all fall down on time or people. Did I get that right?
+[2:05] Marcus: That's exactly it.
+[2:08] Dana: Then here's the short version of what we do. RampKit is onboarding software that gets new sales reps to their first deal without pulling your senior reps off the phones. Most teams are live in two weeks. Does that sound like it fits, or is it off?
+[2:26] Marcus: Two weeks is what I needed to hear. How fast could we actually get this in? And what does it cost for forty seats?
+[2:35] Dana: It's forty dollars a rep a month. We could start setup next week if your content is ready.
+[2:42] Marcus: Okay, I need this. Can you meet with my VP of Sales and our CTO on Thursday? They'll want to see how it connects to Salesforce, and I'd like to get an order form to procurement before the holidays.
+[2:57] Dana: Thursday works. I'll send a calendar invite for two o'clock and bring the security docs for your CTO.
+[3:04] Marcus: Perfect. Send me whatever you need from our side to start setup.
+[3:09] Dana: Will do. Thanks, Marcus.
+[3:11] Marcus: Thanks, talk Thursday.

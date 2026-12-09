@@ -1,0 +1,26 @@
+Dana: Hi Priya, thanks for making the time today. How's your week going?
+Priya: Good, busy. End of quarter, you know how it is.
+Dana: Totally. So I'd love to tell you a bit about RampKit. We were founded two years ago with the vision of reinventing how sales teams onboard. What we've built is an AI platform that takes every new rep from day one to their first closed deal, with guided learning paths, call practice and manager dashboards, all in one place.
+Priya: Okay.
+Dana: Let me share my screen and walk you through the dashboard. So this is the manager view. You can see every rep, where they are in their ramp, which modules they've finished, and their practice call scores. And over here is the content library, where you can drop in your own playbooks.
+Priya: That looks nice. It's very clean.
+Dana: Thanks! We put a lot of work into the design. What are your biggest pain points with onboarding today?
+Priya: I mean, onboarding has always been a bit of a headache for us. I've been asked to get our eight new hires ramped this quarter, so it's on my list.
+Dana: Right, and wouldn't it be great if all of that just ran itself, and every rep got the same experience?
+Priya: Sure, in an ideal world, yeah.
+Dana: That's exactly what RampKit does. We've seen customers cut ramp time by forty percent. If you had a magic wand, what would you fix first?
+Priya: Probably consistency, I guess. But honestly there's no hard date on it. We're mostly focused on the pipeline for next quarter.
+Dana: I hear you, but honestly, think about how much revenue you're leaving on the table every week a rep isn't ramped. You can't really afford not to fix this.
+Priya: Maybe. We do have a process. We use a shared wiki and each new hire shadows a senior rep for a few weeks.
+Dana: And how is that going?
+Priya: It's okay. The wiki falls apart because nobody keeps it current, so people end up asking around.
+Dana: Got it. And our platform would replace all of that. Plus we integrate with Salesforce and Gong out of the box, and there's a mobile app coming next month.
+Priya: Interesting. What does something like this usually cost?
+Dana: It's forty dollars per rep per month, billed annually. And if you sign by the end of the month I can take twenty percent off the first year.
+Priya: Okay. That's good to know.
+Dana: So what do you think? Could you see your team using this?
+Priya: It's really interesting, and I think it's exactly what a lot of teams need. Could you send me a deck? I'll share it with a couple of people and we can circle back.
+Dana: Absolutely, I'll send the deck right after this. Should we put something on the calendar for next week?
+Priya: Let me look at it first and I'll get back to you. Probably after the quarter closes.
+Dana: Sounds good. Thanks so much, Priya.
+Priya: Thanks, Dana. Talk soon.
