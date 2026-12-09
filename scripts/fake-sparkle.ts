@@ -5,7 +5,7 @@
 //   pnpm dev:fake     runs this on http://localhost:8799 and the app against it
 
 import { createServer, type ServerResponse } from "node:http";
-import type { Kind } from "../src/shared/pull-moments.ts";
+import { MOMENTS, type Kind } from "../src/shared/pull-moments.ts";
 
 const PORT = Number(process.env.FAKE_SPARKLE_PORT ?? 8799);
 /** Seconds between turns "read", so a call takes a few seconds to score. */
@@ -105,7 +105,8 @@ createServer(async (req, res) => {
   const path = url.pathname.replace(/^\/public\/v1/, "");
   const [, resource, id, sub] = path.split("/");
 
-  if (resource === "moments" && req.method === "GET") return send(res, 200, page([]));
+  // Every moment the site asks for is "live" here.
+  if (resource === "moments" && req.method === "GET") return send(res, 200, page(MOMENTS.map((m) => ({ name: m.name, status: "live" }))));
   if (resource !== "conversations") return send(res, 404, { code: "not_found", detail: "Not found" });
 
   if (id === "import" && req.method === "POST") {
@@ -127,6 +128,11 @@ createServer(async (req, res) => {
 
   const c = conversations.get(id ?? "");
   if (!c) return send(res, 404, { code: "not_found.conversation", detail: "No such conversation" });
+  if (!sub && req.method === "DELETE") {
+    conversations.delete(c.id);
+    res.writeHead(204).end();
+    return;
+  }
   if (!sub) return send(res, 200, view(c));
   if (sub === "moments") return send(res, 200, page(released(c)));
   if (sub === "turns") {
