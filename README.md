@@ -132,7 +132,7 @@ pnpm exec wrangler secret put TURNSTILE_SITE_KEY
 pnpm exec wrangler secret put TURNSTILE_SECRET_KEY
 ```
 
-It's served at pulleval.com and www.pulleval.com, which are the `routes` in `wrangler.jsonc`. The domain's zone has
+It's served at pulleval.com, and www.pulleval.com redirects there. Both are `routes` in `wrangler.jsonc`. The domain's zone has
 to be in the same Cloudflare account, and its hostname has to be on the Turnstile widget. To run
 your own copy, put your domain there or remove them to use the `workers.dev` address.
 
