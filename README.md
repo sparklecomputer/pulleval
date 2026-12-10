@@ -32,7 +32,7 @@ transcript ─► parse into turns ─► Sparkle import ─► moments stream b
 The site has no database. A transcript, its turns and its moments live in Sparkle, in the
 organization the API key belongs to, and a result page (`/c/cnv_…`) is rebuilt from them every time
 it's opened. Nothing is cached. Sparkle keeps a conversation for 30 days. Anyone with a result's
-link can open it.
+link can open it, and result pages tell search engines not to list them.
 
 Whoever uploads a transcript can delete it sooner. The upload returns a random token, which the page
 keeps in that browser's local storage; Sparkle keeps only its hash, in the conversation's metadata.
@@ -132,8 +132,9 @@ pnpm exec wrangler secret put TURNSTILE_SITE_KEY
 pnpm exec wrangler secret put TURNSTILE_SECRET_KEY
 ```
 
-For pulleval.com, add the zone to the same Cloudflare account, then put
-`"routes": [{ "pattern": "pulleval.com", "custom_domain": true }]` in `wrangler.jsonc`.
+It's served at pulleval.com and www.pulleval.com, which are the `routes` in `wrangler.jsonc`. The domain's zone has
+to be in the same Cloudflare account, and its hostname has to be on the Turnstile widget. To run
+your own copy, put your domain there or remove them to use the `workers.dev` address.
 
 The Worker limits one visitor to 6 scored calls a minute. Every one is an import on the Sparkle
 account and uses its minutes.
